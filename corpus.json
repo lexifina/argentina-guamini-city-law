@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/guamini/acts",
+ "path": "argentina/buenos-aires/guamini/acts",
+ "acts": 189,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Guaminí (SIBOM)",
+ "name": "Guaminí",
+ "code": "AR-B-GUAMINI",
+ "language": "es",
+ "coverage": "189 acts, 189 dated versions from 2017-08-23 to 2026-10-10; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2017-08-23",
+ "record_to": "2026-11-02",
+ "checked_on": "2026-11-02",
+ "record_note": "Publisher: Boletín Oficial Municipal de Guaminí (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
